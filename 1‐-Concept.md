@@ -1,6 +1,5 @@
-# Summary
+ ## Summary
 
+ ## Detailed overview
 
-# Detailed overview
-
-# Example
+ ## Example
