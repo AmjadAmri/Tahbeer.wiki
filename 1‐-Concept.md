@@ -3,4 +3,4 @@
 
 # Detailed overview
 
-# Exsample
+# Example
