@@ -8,4 +8,5 @@ Welcome to the Tahber wiki!
 |Third page|[Refrence](https://github.com/AmjadAmri/Tahber/wiki/4%E2%80%90-Reference)
 |Fourth page|[Contact us](https://github.com/AmjadAmri/Tahber/wiki/5%E2%80%90-Contact-us)
  
-![Program’s icon](https://github.com/AmjadAmri/Tahber/blob/main/WhatsApp%20Image%202023-10-13%20at%2011.02.05%20AM.jpeg) style="width:100%;">
+### ![Program’s icon](https://github.com/AmjadAmri/Tahber/blob/main/WhatsApp%20Image%202023-10-13%20at%2011.02.05%20AM.jpeg) 
+
