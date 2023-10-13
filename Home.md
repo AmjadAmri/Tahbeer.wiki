@@ -1,6 +1,6 @@
 Welcome to the Tahber wiki!
 
-## Table of content:
+# Table of content:
 
 |First page|[Concept](https://github.com/AmjadAmri/Tahber/wiki/2%E2%80%90-Concept)
 |---|---|
