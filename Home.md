@@ -2,7 +2,7 @@ Welcome to the Tahber wiki!
 
 Table of content:
 
-|First page|[Concept]( https://github.com/AmjadAmri/Technical-writing-2/wiki/2%E2%80%90-Functional-Documentation#what-is-a-calculator-)
+|First page|[Concept]( https://github.com/AmjadAmri/Tahber/wiki/2%E2%80%90-Concept)
 |---|---|
 |Second page|[Task](https://github.com/AmjadAmri/Technical-writing-2/wiki/3%E2%80%90-Task_oriented-Documentation#what-is-a-calculator-)
 |Third page| [Refrence]
