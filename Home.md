@@ -1,4 +1,4 @@
-**** Welcome in to use our application (Tahber) to learn how to read and memorize qura’an easily.
+**Welcome in to use our application (Tahber) to learn how to read and memorize qura’an easily.**
 
 ## Table of content:
 
