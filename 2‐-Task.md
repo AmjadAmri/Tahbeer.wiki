@@ -5,8 +5,10 @@ As a new user of the Tahbeer app, you can..
 you have to start the Tahbeer app.
 
 ##  Steps
-1 [1]
-2 [2]
+
+1. kdj
+2.ksdi
+3.
 
 ## Result
 
