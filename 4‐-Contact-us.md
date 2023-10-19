@@ -1,4 +1,4 @@
 ## For contact:
 |E-mail| [s444000565@st.uqu.edu.sa](mailto:s444000565@st.uqu.edu.sa)
 |---|---|
-|Phone number| (966)&nbsp;562&#562;049
+|Phone number| +966-562-562-049
