@@ -5,9 +5,8 @@ As a new user of the Tahbeer app, you can..
 you have to start the Tahbeer app.
 
 ##  Steps
-1-
-2-
-3-
+- [1]
+- [2]
 
 ## Result
 
