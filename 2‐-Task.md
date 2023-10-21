@@ -20,9 +20,9 @@ Then read the steps to know how to use Tahbeer app .
 
 5. Select the verse that you want to start from it.
 
-6. Click on the record button and start Recitationز
+6. Click on the record button and start Recitation.
 
-7. Check your mistakes if you have them
+7. Check your mistakes if you have them.
 
 
 
