@@ -16,6 +16,15 @@ Then read the steps to know how to use Tahbeer app .
 
 3. Choose the learn type.
 
+4. Choose the Surah that you want it.
+
+5. Select the verse that you want to start from it.
+
+6. Click on the record button and start Recitationز
+
+7. Check your mistakes if you have them
+
+
 
 [](https:)
 [for more information see here](https://github.com/AmjadAmri/Tahbeer/wiki/3%E2%80%90-Reference#summary)
