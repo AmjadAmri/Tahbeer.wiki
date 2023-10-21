@@ -7,7 +7,7 @@ This app apply you to learn how to read and memorize qura’an easily.**
 |---|---|
 |Second page|[Task](https://github.com/AmjadAmri/Tahber/wiki/2%E2%80%90-Task)
 |Third page|[Refrence](https://github.com/AmjadAmri/Tahber/wiki/3%E2%80%90-Reference)
-|Fourth page|[Contact us](https://github.com/AmjadAmri/Tahber/wiki/4%E2%80%90-Contact-us)
+|Fourth page|[About us](https://github.com/AmjadAmri/Tahber/wiki/4%E2%80%90-About-us)
 |Fifth page|[FAQs](https://github.com/AmjadAmri/Tahbeer/wiki/5%E2%80%90-FAQs)
 
  **the interface of the program.**
