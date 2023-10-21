@@ -14,9 +14,11 @@ what Al-Tahber is :
 - verifies the accuracy of your reading by recording it 
 - correct your mistakes with an explanation for them 
 
-![al](https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-13%20at%207.19.11%20AM.jpeg)
+
 
 
 
 
  ## Example
+
+![al](https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-13%20at%207.19.11%20AM.jpeg)
