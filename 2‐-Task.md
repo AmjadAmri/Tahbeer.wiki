@@ -24,6 +24,9 @@ Then read the steps to know how to use Tahbeer app .
 
 7. Check your mistakes if you have them.
 
+
+**This Video explans steps**
+
 - [English version](رابط الفيديو)
 
 - [Arabic version](رابط الفيديو)
