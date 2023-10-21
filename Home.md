@@ -1,4 +1,4 @@
-**Welcome in to our application (Tahber) 
+**Welcome in to our application (Tahber),
 This app apply you to learn how to read and memorize qura’an easily.**
 
 ## Table of content:
