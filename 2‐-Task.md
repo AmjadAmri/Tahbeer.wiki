@@ -10,6 +10,7 @@ you have to start the Tahbeer app.
 2.ksdi
 3.
 4.
+> :bulb: **Tip:** Remember to appreciate the little things 
 
 ## Result
 
