@@ -61,7 +61,5 @@ Then the app will send you a message that contain the mistakes or the missing wo
 
 
 
-<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/IMG-20231018-WA0021.jpg" width="150" height="350">
-<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/IMG-20231018-WA0020.jpg" width="150" height="350">
-
-
+<img src="" width="400" height="600">
+<img src="" width="400" height="600">
