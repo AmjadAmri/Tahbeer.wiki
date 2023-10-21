@@ -1,8 +1,8 @@
 ## summary
 
-> :memo: **Note:**  Work steps are easier and clearer when you see this guide to understand the flow of steps.
+> :memo: **Note:**  This image have more detailed steps , and explains the interfaces clearly.
 
-<img src="">
+<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-21%20at%2010.19.07%20PM.jpeg">
 
 
 
