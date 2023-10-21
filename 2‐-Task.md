@@ -24,9 +24,13 @@ Then read the steps to know how to use Tahbeer app .
 
 7. Check your mistakes if you have them.
 
+- [English version](رابط الفيديو)
+
+- [Arabic version](رابط الفيديو)
 
 
-[](https:)
+
+
 [for more information see here](https://github.com/AmjadAmri/Tahbeer/wiki/3%E2%80%90-Reference#summary)
 
 ## Result
