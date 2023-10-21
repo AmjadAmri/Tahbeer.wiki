@@ -9,7 +9,7 @@
 |Fourth page|[Contact us](https://github.com/AmjadAmri/Tahber/wiki/4%E2%80%90-Contact-us)
  
 
-<img src="https://github.com/AmjadAmri/Tahber/blob/main/WhatsApp%20Image%202023-10-13%20at%2011.02.05%20AM.jpeg" width="550" height="600">
+<img src="https://github.com/AmjadAmri/Tahber/blob/main/WhatsApp%20Image%202023-10-13%20at%2011.02.05%20AM.jpeg" width="550" height="550">
 
 
 
