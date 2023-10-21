@@ -3,9 +3,7 @@
 ( what is this ? ) 
 
 
- We offer you this application (Tahbeer), to help you learn to read and memorize the Qur’an, as we offer you to learn the seven recitations, and you can record your voice after learning to ensure the correctness of your pronunciation. 
-
-Take a look at our other content to find out more information. 
+Al-Tahber application proposed a solution to recitation and learning Holy Quran.
 
 
 ## Detailed overview 
