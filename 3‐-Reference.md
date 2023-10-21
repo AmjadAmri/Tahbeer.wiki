@@ -1,6 +1,6 @@
 ## summary
 
-work steps are easier and clearer when you see this guide to understand the flow of steps.
+> :bulb: **Tip:** work steps are easier and clearer when you see this guide to understand the flow of steps.
 
 
 
