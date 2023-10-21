@@ -1,3 +1,4 @@
+$ <[span](http://december.com/html/4/element/span.html) style="color: #7CFC00">The quick brown fox</[span](http://december.com/html/4/element/span.html)>
 <div style="color:Crimson">Q1- The application does not work
 Make sure you are connected to the network. 
 Make sure you update the application. 
