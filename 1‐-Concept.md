@@ -1,8 +1,5 @@
  ## Summary
 
-( what is this ? ) 
-
-
 Al-Tahber application proposed a solution to recitation and learning Holy Quran.
 
 
