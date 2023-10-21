@@ -23,4 +23,4 @@ What Al-Tahber is :
 
  ## Example
 
-<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9.jpg" width="350" height="500">
+<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/IMG-20231018-WA0023.jpg" width="350" height="500">
