@@ -1,11 +1,21 @@
 ## Summary
-as a new user, this helps you to know how to start and to use this application.
+As a new user, this helps you to know how to start and to use this application.
 
 
 ## Prerequisites
-you have started Al-Tahber application.
+* Download Al-Tahber application.
+* Network on.
+
+Then read the steps to know how to use Tahbeer app .
 
 ##  Steps
+
+1. Enter the app and click to start (للبدء اضغط هنا).
+
+2. Choose one of the 7 Qiraat.
+
+3. Choose the learn type.
+
 
 [](https:)
 [for more information see here](https://github.com/AmjadAmri/Tahbeer/wiki/3%E2%80%90-Reference#summary)
