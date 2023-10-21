@@ -14,7 +14,7 @@ what Al-Tahber is :
 - verifies the accuracy of your reading by recording it 
 - correct your mistakes with an explanation for them 
 
-
+![alt text](image.jpg)
 
 
 
