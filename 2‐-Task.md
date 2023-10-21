@@ -1,8 +1,9 @@
 ## Summary
-As a new user of the Tahbeer app, you can..
+as a new user, this helps you to know how to start and to use this application 
+
 
 ## Prerequisites
-you have to start the Tahbeer app.
+you have started Al-Tahber application 
 
 ##  Steps
 
@@ -13,5 +14,5 @@ you have to start the Tahbeer app.
 > :bulb: **Tip:** Remember to appreciate the little things 
 
 ## Result
-
+![alt text](image.jpg)
 ## Example
