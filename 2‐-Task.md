@@ -33,3 +33,5 @@ Then read the steps to know how to use Tahbeer app .
 <img src="https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-21%20at%204.37.00%20AM.jpeg" width="600" height="400">
  
 ## Example
+
+![](ttps://github.com/AmjadAmri/Tahbeer/blob/main/Screenshot%202023-10-21%20211252.png)
