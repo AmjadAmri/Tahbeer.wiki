@@ -1,13 +1,17 @@
-<ul style="list-style-type:square;">
-<li>Q1- The surah was not shown
-</li>
-<li>Q2- The application does not work
-</li>
-*Ans1 - Make sure you are connected to the network. 
-Make sure you update the application. 
-Make sure that your phone works with the version of the application.
+$ <span style="color:red">Q1- The application does not work
+</span>
 
 
-<li>Q3</li>
-<li>Q4</li>
-</u1>
+$ <span style="color:red">Q2- The surah was not shown
+</span>
+
+
+
+$ <span style="color:red">Q3- I cannot understand the colors displayed in the error message
+</span>
+
+
+
+$ <span style="color:red">Q4- The record button does not work
+</span>
+
