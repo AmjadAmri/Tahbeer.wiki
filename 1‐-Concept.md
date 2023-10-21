@@ -7,7 +7,11 @@ Al-Tahber application proposed a solution to recitation and learning Holy Quran.
 
 **(Application features)**
 
-This app use a machine learning approach and natural language processing. In this project, the sound of the reciter had recorded, and it  converted onto Arabic text to recognize the character of text using Google API. The dataset collected utilizing Google forms and Qur’anic audio websites and then labeled manually. A set of machine learning algorithms have tried and tested. The result showed that Random Forest achieved the highest accuracy with 100%, and the testing results of the Qur'an using the Tahbeer system are very encouraging.
+what Al-Tahber is : 
+1 an application to learn the holy Quran
+2 provide two types of learning , reciting and memorizing
+3 verifies the accuracy of your reading by recording it 
+4 correct your mistakes with an explanation for them 
 
 
 
