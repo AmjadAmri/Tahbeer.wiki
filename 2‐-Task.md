@@ -50,10 +50,8 @@ In the recitation case, if the verse is read correctly, the verse will be colore
 then the app will check it and give you a messages if you have a mistake**
 
 
-
-
-<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-21%20at%2010.44.40%20PM.jpeg" width="400" height="300">
-<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-21%20at%2010.44.40%20PM.jpeg" width="400" height="300">
+<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-21%20at%2010.44.40%20PM.jpeg" width="600" height="300">
+<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-21%20at%2010.45.02%20PM.jpeg" width="600" height="300">
 
 
 ** If you choose to Memorizing the surah : **
