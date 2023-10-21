@@ -21,4 +21,4 @@ what Al-Tahber is :
 
  ## Example
 
-![al](https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-13%20at%207.19.11%20AM.jpeg)
+![](https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-13%20at%207.19.11%20AM.jpeg)
