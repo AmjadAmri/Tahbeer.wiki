@@ -20,6 +20,6 @@ What Al-Tahber is :
 
  ## Example
 
-screenshot while the app is working
+screenshot while the app is working:
 
 <img src="https://github.com/AmjadAmri/Tahbeer/blob/main/IMG-20231018-WA0023.jpg" width="350" height="500">
