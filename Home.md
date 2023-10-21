@@ -1,5 +1,5 @@
 **Welcome in to use our application (Tahber) to learn how to read and memorize qura’an easily.**
-
+~~The world is flat.~~
 ## Table of content:
 
 |First page|[Concept](https://github.com/AmjadAmri/Tahber/wiki/1%E2%80%90-Concept)
