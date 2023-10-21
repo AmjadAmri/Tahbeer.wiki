@@ -29,7 +29,7 @@ Then read the steps to know how to use Tahbeer app .
 
 - [English version](https://youtu.be/YHALbDvBO_Q?feature=shared)
 
-- [Arabic version](رابط الفيديو)
+- [Arabic version](https://youtu.be/VHJi9SGXTdw?feature=shared)
 
 
 
