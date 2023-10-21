@@ -50,9 +50,8 @@ In the recitation case, if the verse is read correctly, the verse will be colore
 then the app will check it and give you a messages if you have a mistake**
 
 
+![](https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-21%20at%2010.44.40%20PM.jpeg)
 
-<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/IMG-20231018-WA0023.jpg" width="150" height="350">
-<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/IMG-20231018-WA0022.jpg" width="150" height="350">
 
 
 
