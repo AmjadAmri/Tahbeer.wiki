@@ -1,8 +1,11 @@
 ## for Contact:
 
-|E-mail| [s444000565@st.uqu.edu.sa](mailto:s444000565@st.uqu.edu.sa) 
+|Amjad| [s444000565@st.uqu.edu.sa](mailto:s444000565@st.uqu.edu.sa) 
 |---|---|
-|Phone number| +(966) 562-256-049
+|Buruj| [s444006316@st.uqu.edu.sa](mailto:s444006316@st.uqu.edu.sa) 
+|---|---|
+|Malath| +(966) 562-256-049
+
 
 ## Team:
 * AmjadAmri
