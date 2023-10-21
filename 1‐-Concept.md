@@ -1,18 +1,20 @@
  ## Summary
 
-Al-Tahber application proposed a solution to recitation and learning Holy Quran.
+Al-Tahber application proposed a solution to recitation and learning Holy Quran,
+and also helps you to memoriz the Verses of the Qur'an.
 
 
 ## Detailed overview 
 
 **(Application features)**
 
-what Al-Tahber is : 
+What Al-Tahber is : 
 
-- an application to learn the holy Quran.
-- provide two types of learning , reciting and memorizing.
-- verifies the accuracy of your reading by recording it.
-- correct your mistakes with an explanation for them. 
+- An application to learn the holy Quran.
+- Provide two types of learning , reciting and memorizing.
+- Apply you to learn with the seven Qiraat.
+- Verifies the accuracy of your reading by recording it.
+- Correct your mistakes with an explanation for them. 
 
 
 
