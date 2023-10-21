@@ -1,9 +1,9 @@
 ## Summary
-as a new user, this helps you to know how to start and to use this application 
+as a new user, this helps you to know how to start and to use this application.
 
 
 ## Prerequisites
-you have started Al-Tahber application 
+you have started Al-Tahber application.
 
 ##  Steps
 
