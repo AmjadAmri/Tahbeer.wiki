@@ -62,4 +62,4 @@ Then the app will send you a message that contain the mistakes or the missing wo
 
 
 <img src="https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-21%20at%2010.45.39%20PM.jpeg" width="400" height="600">
-<img src="" width="400" height="600">
+<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-21%20at%2010.46.00%20PM.jpeg" width="400" height="600">
