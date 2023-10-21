@@ -54,7 +54,8 @@ then the app will check it and give you a messages if you have a mistake**
 <img src="https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-21%20at%2010.45.02%20PM.jpeg" width="400" height="600">
 
 
-** If you choose to Memorizing the surah : **
+
+**If you choose to Memorizing the surah :**
 
 **The app hides the verses for you and asks you to click the record button and you must start say what you Memorize.
 Then the app will send you a message that contain the mistakes or the missing words.**
