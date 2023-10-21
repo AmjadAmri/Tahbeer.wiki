@@ -17,11 +17,6 @@ What Al-Tahber is :
 - Correct your mistakes with an explanation for them. 
 - Allows you to choose a surah, or a verse to start from. and you can find out whether it is Makkyya or Madanyya.
 
-
-
-
-
-
  ## Example
 
 <img src="https://github.com/AmjadAmri/Tahbeer/blob/main/IMG-20231018-WA0023.jpg" width="350" height="500">
