@@ -21,4 +21,4 @@ what Al-Tahber is :
 
  ## Example
 
-<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-13%20at%207.19.11%20AM.jpeg" width="600" height="450">
+<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-13%20at%207.19.11%20AM.jpeg" width="600" height="600">
