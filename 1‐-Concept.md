@@ -1,6 +1,6 @@
  ## Summary
 
-**Al-Tahber application proposed a solution to recitation and learning Holy Quran.
+**Al-Tahber application proposed a solution to recitation and learning Holy Quran.**
 
 
 ## Detailed overview 
