@@ -42,10 +42,10 @@ Then read the steps to know how to use Tahbeer app .
 
 ## Example
 
-* If you choose Reciting the surah :
+**If you choose Reciting the surah :**
 
-The app will ask you to click the record button and read the surah, 
-then the app will check it and give you a messages if you have a mistake
+**The app will ask you to click the record button and read the surah, 
+then the app will check it and give you a messages if you have a mistake**
 
 
 
@@ -54,10 +54,10 @@ then the app will check it and give you a messages if you have a mistake
 
 
 
-* If you choose to Memorizing the surah : 
+** If you choose to Memorizing the surah : **
 
-The app hides the verses for you and asks you to click the record button and you must start say what you Memorize.
-Then the app will send you a message that contain the mistakes or the missing words.
+**The app hides the verses for you and asks you to click the record button and you must start say what you Memorize.
+Then the app will send you a message that contain the mistakes or the missing words.**
 
 
 
