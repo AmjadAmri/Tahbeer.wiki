@@ -39,6 +39,7 @@ Then read the steps to know how to use Tahbeer app .
 ## Result
 <img src="https://github.com/AmjadAmri/Tahbeer/blob/main/WhatsApp%20Image%202023-10-21%20at%204.37.00%20AM.jpeg" width="600" height="400">
 
+
 In the recitation case, if the verse is read correctly, the verse will be colored green. If the verse was read wrong, the mistake will be colored according to the type of mistake: if it is Harakat it will be in red, but Tajweed is in yellow with a mistake explanation. and the user can press the number of verse to show the explanation of the mistake.
 
 ## Example
