@@ -10,7 +10,7 @@ Then read the steps to know how to use Tahbeer app .
 
 ##  Steps
 
-1. Enter the app and click to start (للبدء اضغط هنا).
+1. Enter the app and click (للبدء اضغط هنا) to start.
 
 2. Choose one of the 7 Qiraat.
 
