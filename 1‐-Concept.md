@@ -15,7 +15,7 @@ What Al-Tahber is :
 - Apply you to learn with the seven Qiraat.
 - Verifies the accuracy of your reading by recording it.
 - Correct your mistakes with an explanation for them. 
-- Allows you to choose a surah, or a verse to start from. and you can find out whether it is Makkyya or Madanyya
+- Allows you to choose a surah, or a verse to start from. and you can find out whether it is Makkyya or Madanyya.
 
 
 
