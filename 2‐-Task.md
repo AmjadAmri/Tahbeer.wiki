@@ -47,7 +47,6 @@ Then read the steps to know how to use Tahbeer app .
 
 The app will ask you to click the record button and read the surah, 
 then the app will check it and give you a messages if you have a mistake
-<img src="https://github.com/AmjadAmri/Tahbeer/blob/main/IMG-20231018-WA0023.jpg" width="150" height="350">
 <img src="https://github.com/AmjadAmri/Tahbeer/blob/main/IMG-20231018-WA0023.jpg" width="150" height="350">
 <img src="https://github.com/AmjadAmri/Tahbeer/blob/main/IMG-20231018-WA0022.jpg" width="150" height="350">
 
